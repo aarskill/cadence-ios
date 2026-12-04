@@ -1,1 +1,27 @@
-{"name":"Cadence","identifier":"ch.aaron.cadence.source","apps":[],"news":[]}
+{
+  "name": "Cadence",
+  "identifier": "ch.aaron.cadence.source",
+  "sourceURL": "https://raw.githubusercontent.com/aarskill/cadence-ios/main/apps.json",
+  "apps": [
+    {
+      "name": "Cadence",
+      "bundleIdentifier": "ch.aaron.cadence.ios",
+      "developerName": "Aaron",
+      "subtitle": "YouTube Music with crossfade",
+      "localizedDescription": "Cadence for iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/aarskill/cadence-ios/main/icon.png",
+      "tintColor": "#1db954",
+      "versions": [
+        {
+          "version": "0.1.32",
+          "buildVersion": "32",
+          "date": "2026-12-04T20:35:30Z",
+          "size": 540871,
+          "downloadURL": "https://github.com/aarskill/cadence-ios/releases/download/b32/Cadence.ipa",
+          "minOSVersion": "16.0"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
